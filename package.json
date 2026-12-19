@@ -3,7 +3,8 @@
   "scripts": {
     "dev": "next",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "data:build": "node scripts/parse-readme.mjs ../osint_stuff_tool_collection/README.md data/tools.json"
   },
   "dependencies": {
     "next": "^16.4.1",

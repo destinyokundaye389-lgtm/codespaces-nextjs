@@ -1,6 +1,5 @@
 body {
-  font-family: 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica',
-    'Arial', sans-serif;
+  font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
   margin: 0 auto;
   font-size: 16px;
   line-height: 1.65;
@@ -12,3 +11,5 @@ body {
   text-rendering: optimizeLegibility;
   hyphens: auto;
 }
+
+* { box-sizing: border-box; }
